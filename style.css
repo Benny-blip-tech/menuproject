@@ -1,0 +1,1283 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0d2925;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+
+
+.hero {
+    height: 65vh;
+    margin: 25px 17px 0;
+
+    position: relative;
+
+    background:url("menu-img1.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+
+.navbar {
+    height: 100px;
+    padding: 0 27px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-links {
+    display: flex;
+    gap: 40px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    transition: 0.3s;
+}
+.nav-links a .spam {
+    border-bottom: 1px solid #b18b57;
+    /* color: #b18b57; */
+}
+
+.nav-links a:hover {
+border-bottom: 1px solid #b18b57;
+}
+
+
+
+.logo {
+    position: absolute;
+    left: 45%;
+    top: 15px;
+    /* transform: translateX(-50%); */
+    width: 200px;
+    /* background: #0d2925; */
+
+
+}
+.logo img{
+    width: 190px;
+    height: 70px;
+}
+
+.booking-btn {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+
+    font-size: 11px;
+    letter-spacing: 1px;
+
+    border: 1px solid #a78350;
+    padding: 17px 42px;
+
+    transition: 0.4s;
+}
+
+.booking-btn:hover {
+    background: #a78350;
+}
+
+/* HERO TITLE */
+
+.hero-title {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.hero-title h1 {
+    font-size: 40px;
+    font-weight: 300;
+    letter-spacing: 7px;
+}
+
+.hero-title p {
+    margin-top: 17px;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+
+/* APPETIZERS SECTION */
+
+.appetizers-section {
+    background: #0d2925;
+    color: #ffffff;
+
+    min-height: 800px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    position: relative;
+    overflow: hidden;
+
+    padding: 55px 10% 80px;
+}
+
+/* Vertical decorative lines */
+
+.appetizers-section::before {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 33.33%;
+
+    width: 1px;
+    background: rgba(255,255,255,0.12);
+}
+
+.appetizers-section::after {
+    content: "";
+    position: absolute;
+
+    top: 0;
+    bottom: 0;
+    left: 66.66%;
+
+    width: 1px;
+    background: rgba(255,255,255,0.12);
+}
+
+/* LEFT MENU CONTENT */
+
+.appetizers-content {
+    position: relative;
+    z-index: 1;
+
+    padding: 95px 50px 0 0;
+}
+
+/* APPETIZERS HEADING */
+
+.appetizers-heading {
+    font-size: 25px;
+    font-weight: 400;
+
+    letter-spacing: 3px;
+    margin-bottom: 40px;
+}
+
+.appetizers-heading span {
+    color: #b18b57;
+    font-size: 25px;
+}
+
+/* FOOD LIST */
+
+.appetizer-list {
+    width: 100%;
+}
+
+.appetizer-item {
+    margin-bottom: 28px;
+}
+
+/* FOOD NAME AND PRICE */
+
+.food-title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    /* gap: 10px; */
+}
+
+.food-title h3 {
+    font-size: 15px;
+    font-weight: 400;
+
+    letter-spacing: 1.5px;
+}
+
+.food-title span {
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+/* FOOD DESCRIPTION */
+
+.appetizer-item p {
+    color: #b9c5c1;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    max-width: 350px;
+    margin-top: 10px;
+}
+
+
+/* RIGHT FOOD IMAGE */
+
+.appetizers-image {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    padding-top: 0;
+}
+
+.appetizers-image img {
+    width: 455px;
+    height: 685px;
+
+    object-fit: cover;
+
+    border-radius: 230px 230px 0 0;
+}
+
+/* MAIN COURSES SECTION */
+
+.main-courses {
+    background: #0d2925;
+    color: white;
+
+    min-height: 850px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    position: relative;
+    overflow: hidden;
+
+    padding: 60px 10%;
+}
+
+
+/* VERTICAL DECORATIVE LINES */
+
+.main-courses::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 33.33%;
+
+    width: 1px;
+
+    background: rgba(255,255,255,0.12);
+}
+
+.main-courses::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 66.66%;
+
+    width: 1px;
+
+    background: rgba(255,255,255,0.12);
+}
+
+
+/* LEFT IMAGE */
+
+.main-course-image {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.main-course-image img {
+    width: 435px;
+    height: 680px;
+
+    object-fit: cover;
+
+    border-radius: 0 230px 0 0;
+}
+
+
+/* RIGHT CONTENT */
+
+.main-course-content {
+    position: relative;
+    z-index: 1;
+
+    padding: 180px 0 0 100px;
+}
+
+
+/* HEADING */
+
+.main-course-heading {
+    font-size: 25px;
+    font-weight: 400;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 40px;
+}
+
+.main-course-heading span {
+    color: #b18b57;
+}
+
+
+/* FOOD ITEMS */
+
+.main-course-item {
+    margin-bottom: 27px;
+}
+
+.main-course-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.main-course-title h3 {
+    font-size: 15px;
+    font-weight: 400;
+
+    letter-spacing: 1.5px;
+}
+
+.main-course-title span {
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+
+/* DESCRIPTION */
+
+.main-course-item p {
+    color: #b9c5c1;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    max-width: 350px;
+    margin-top: 10px;
+}
+
+
+
+/* DESSERTS SECTION */
+
+.desserts-section {
+    background: #0d2925;
+    color: white;
+
+    min-height: 900px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    position: relative;
+    overflow: hidden;
+
+    padding: 60px 10%;
+}
+
+
+/* VERTICAL DECORATIVE LINES */
+
+.desserts-section::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 33.33%;
+
+    width: 1px;
+    background: rgba(255,255,255,0.12);
+}
+
+.desserts-section::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 66.66%;
+
+    width: 1px;
+    background: rgba(255,255,255,0.12);
+}
+
+
+/* LEFT MENU */
+
+.desserts-content {
+    position: relative;
+    z-index: 2;
+
+    padding: 65px 40px 0 0;
+}
+
+
+/* HEADING */
+
+.desserts-heading {
+    font-size: 25px;
+    font-weight: 400;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 40px;
+}
+
+.desserts-heading span {
+    color: #b18b57;
+}
+
+
+/* DESSERT LIST */
+
+.dessert-item {
+    margin-bottom: 27px;
+}
+
+
+/* NAME AND PRICE */
+
+.dessert-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 15px;
+}
+
+.dessert-title h3 {
+    font-size: 15px;
+    font-weight: 400;
+
+    letter-spacing: 1.5px;
+}
+
+.dessert-title span {
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+
+/* DESCRIPTION */
+
+.dessert-item p {
+    color: #b9c5c1;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    max-width: 350px;
+
+    margin-top: 10px;
+}
+
+
+/* RIGHT IMAGE CONTAINER */
+
+.desserts-images {
+    position: relative;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    gap: 90px;
+}
+
+
+/* FIRST IMAGE */
+
+.dessert-image-one img {
+    width: 370px;
+    height: 450px;
+
+    object-fit: cover;
+
+    border-radius: 45%;
+}
+
+
+/* SECOND IMAGE */
+
+.dessert-image-two {
+    margin-left: -40px;
+}
+
+.dessert-image-two img {
+    width: 465px;
+    height: 310px;
+
+    object-fit: cover;
+}
+
+
+
+/* DRINKS SECTION */
+
+.drinks-section {
+    background: #0d2925;
+    color: white;
+
+    min-height: 850px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    position: relative;
+    overflow: hidden;
+
+    padding: 60px 10%;
+}
+
+
+/* VERTICAL DECORATIVE LINES */
+
+.drinks-section::before {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 33.33%;
+
+    width: 1px;
+
+    background: rgba(255,255,255,0.12);
+}
+
+.drinks-section::after {
+    content: "";
+
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 66.66%;
+
+    width: 1px;
+
+    background: rgba(255,255,255,0.12);
+}
+
+
+/* LEFT IMAGE */
+
+.drinks-image {
+    position: relative;
+    z-index: 1;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+.drinks-image img {
+    width: 455px;
+    height: 710px;
+
+    object-fit: cover;
+
+    border-radius: 0 0 230px 0;
+}
+
+
+/* RIGHT MENU */
+
+.drinks-content {
+    position: relative;
+    z-index: 1;
+
+    padding: 110px 0 0 100px;
+}
+
+
+/* HEADING */
+
+.drinks-heading {
+    font-size: 25px;
+    font-weight: 400;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 40px;
+}
+
+.drinks-heading span {
+    color: #b18b57;
+}
+
+
+/* DRINK ITEMS */
+
+.drink-item {
+    margin-bottom: 25px;
+}
+
+
+/* NAME AND PRICE */
+
+.drink-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+}
+
+.drink-title h3 {
+    font-size: 15px;
+    font-weight: 400;
+
+    letter-spacing: 1.5px;
+}
+
+.drink-title span {
+    font-size: 15px;
+    white-space: nowrap;
+}
+
+
+/* DESCRIPTION */
+
+.drink-item p {
+    color: #b9c5c1;
+
+    font-size: 14px;
+    line-height: 1.9;
+
+    max-width: 350px;
+
+    margin-top: 10px;
+}
+
+
+/* BOOKING SECTION */
+
+.booking-section {
+    width: 100%;
+    min-height: 465px;
+
+    background: url("menu-img7.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.booking-overlay {
+    width: 85%;
+    text-align: center;
+}
+
+.booking-overlay h2 {
+    color: white;
+    font-size: 34px;
+    font-weight: 400;
+    letter-spacing: 5px;
+    margin-bottom: 65px;
+}
+
+.booking-form {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1fr 170px;
+    gap: 25px;
+    align-items: center;
+}
+
+.booking-form select,
+.booking-form input {
+    width: 100%;
+    padding: 12px 5px;
+
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #aaa;
+
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.booking-form select option {
+    color: black;
+}
+
+.booking-form input {
+    color-scheme: dark;
+}
+
+.booking-form button {
+    padding: 14px 20px;
+    background: transparent;
+    border: 1px solid #ad8956;
+
+    color: white;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.booking-form button:hover {
+    background: #ad8956;
+    color: white;
+}
+
+.booking-note {
+    color: #ddd;
+    text-align: left;
+    margin-top: 22px;
+    font-size: 14px;
+}
+
+
+/* FOOTER SECTION */
+
+.restaurant-footer {
+    width: 100%;
+    min-height: 390px;
+    /* background: #062d29; */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+    padding: 70px 5%;
+}
+
+.footer-container {
+    width: 90%;
+    max-width: 1200px;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+
+.footer-box {
+    text-align: center;
+    padding: 25px 15px;
+    color: #c4d0ce;
+}
+
+.footer-box:not(:last-child) {
+    border-right: 1px solid #536663;
+}
+
+.footer-box h3 {
+    color: white;
+    font-size: 16px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.footer-box p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+
+/* BACK TO TOP */
+
+.back-to-top {
+    position: absolute;
+    right: 40px;
+    bottom: 30px;
+
+    padding: 13px 10px;
+    border: 1px solid #ad8956;
+    outline: 1px solid #ad8956;
+    outline-offset: 4px;
+
+    color: white;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+/* FINAL BOTTOM FOOTER */
+
+.bottom-footer {
+    width: 100%;
+    min-height: 112px;
+    background: #062d29;
+    padding: 0 8%;
+
+    display: flex;
+    align-items: center;
+}
+
+.footer-top-line {
+    width: 100%;
+    min-height: 70px;
+
+    display: grid;
+    grid-template-columns: 1fr 200px 1fr 55px;
+    align-items: center;
+    gap: 20px;
+
+    border-top: 1px solid #526763;
+    position: relative;
+}
+
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.social-links a {
+    color: #d4d9d7;
+    text-decoration: none;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    transition: 0.3s;
+}
+
+.social-links a:hover {
+    color: #b18b55;
+}
+
+.social-links span {
+    color: #b18b55;
+}
+
+
+/* LOGO */
+
+.footer-logo {
+    text-align: center;
+    position: absolute;
+    left: 50%;
+    top: -43px;
+    transform: translateX(-50%);
+
+    background: #062d29;
+    /* padding: 0 25px;*/
+
+    width: 100px;
+    height: 100px;
+}
+.footer-logo img {
+    width: 100px;
+    height: 100px;
+    /* object-fit: cover; */
+    /* border-radius: 50%; */
+}
+/* 
+.logo-decoration {
+    color: #b18b55;
+    font-size: 20px;
+    line-height: 20px;
+} */
+/* 
+.footer-logo h2 {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 400;
+    margin: 0;
+}
+ */
+
+.copyright {
+    color: #bfc9c6;
+    /* text-align: right; */
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    position: absolute;
+    right: 40px;
+}
+
+
+
+
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .desserts-section {
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+    .dessert-image-one img {
+        width: 100%;
+        max-width: 300px;
+        height: 380px;
+    }
+
+    .dessert-image-two img {
+        width: 100%;
+        max-width: 350px;
+        height: 260px;
+    }
+
+    .desserts-content {
+        padding-right: 15px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .desserts-section {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+    }
+
+    .desserts-content {
+        padding: 10px 0;
+    }
+
+    .desserts-images {
+        gap: 40px;
+    }
+
+    .dessert-image-one img {
+        width: 300px;
+        height: 350px;
+    }
+
+    .dessert-image-two {
+        margin-left: 0;
+    }
+
+    .dessert-image-two img {
+        width: 100%;
+        height: 250px;
+    }
+
+}
+
+/* RESPONSIVE DESIGN */
+
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .hero {
+        /* display: flex; */
+        height: 500px;
+        margin: 10px;
+    }
+
+    .navbar{
+        /* background-color: yellow; */
+        position: relative;
+    }
+
+
+    .booking-btn{
+        position: absolute;
+        right: 0;
+    }
+
+    .navbar {
+        padding: 15px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .logo {
+        /* left: 20px; */
+        transform: none; 
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    .logo h2 {
+        font-size: 10px;
+    }
+
+    .booking-btn {
+        padding: 12px 15px;
+        font-size: 9px;
+    }
+
+    .hero-title h1 {
+        font-size: 28px;
+    }
+
+    
+}
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .appetizers-section {
+        padding: 60px 5%;
+        grid-template-columns: 1fr 1fr;
+        gap: 25px;
+    }
+
+    .appetizers-content {
+        padding: 60px 15px 0 0;
+    }
+
+    .appetizers-image img {
+        width: 100%;
+        height: 500px;
+    }
+
+    .food-title h3 {
+        font-size: 12px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .appetizers-section {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+    }
+
+    .appetizers-content {
+        padding: 20px 0;
+    }
+
+    .appetizers-heading {
+        font-size: 21px;
+    }
+
+    .appetizers-image img {
+        width: 100%;
+        max-width: 350px;
+        height: 450px;
+    }
+
+}
+@media (max-width: 900px) {
+
+    .main-courses {
+        padding: 50px 5%;
+        gap: 30px;
+    }
+
+    .main-course-image img {
+        width: 100%;
+        height: 550px;
+    }
+
+    .main-course-content {
+        padding: 100px 0 0 20px;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .main-courses {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+        gap: 40px;
+    }
+
+    .main-course-image img {
+        width: 100%;
+        max-width: 350px;
+        height: 480px;
+    }
+
+    .main-course-content {
+        padding: 10px 0;
+    }
+
+    .main-course-heading {
+        font-size: 21px;
+    }
+
+}
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .desserts-section {
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+    .dessert-image-one img {
+        width: 100%;
+        max-width: 300px;
+        height: 380px;
+    }
+
+    .dessert-image-two img {
+        width: 100%;
+        max-width: 350px;
+        height: 260px;
+    }
+
+    .desserts-content {
+        padding-right: 15px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .desserts-section {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+    }
+
+    .desserts-content {
+        padding: 10px 0;
+    }
+
+    .desserts-images {
+        gap: 40px;
+    }
+
+    .dessert-image-one img {
+        width: 300px;
+        height: 350px;
+    }
+
+    .dessert-image-two {
+        margin-left: 0;
+    }
+
+    .dessert-image-two img {
+        width: 100%;
+        height: 250px;
+    }
+
+}
+
+/* TABLET RESPONSIVENESS */
+
+@media (max-width: 900px) {
+
+    .drinks-section {
+        padding: 50px 5%;
+        gap: 25px;
+    }
+
+    .drinks-image img {
+        width: 100%;
+        height: 600px;
+    }
+
+    .drinks-content {
+        padding: 100px 0 0 20px;
+    }
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .drinks-section {
+        grid-template-columns: 1fr;
+        padding: 50px 25px;
+        gap: 40px;
+    }
+
+    .drinks-image img {
+        width: 100%;
+        max-width: 350px;
+        height: 500px;
+    }
+
+    .drinks-content {
+        padding: 10px 0;
+    }
+
+    .drinks-heading {
+        font-size: 21px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .booking-section {
+        min-height: 500px;
+    }
+
+    .booking-overlay {
+        width: 90%;
+    }
+
+    .booking-overlay h2 {
+        font-size: 27px;
+        margin-bottom: 35px;
+    }
+
+    .booking-form {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .booking-form button {
+        width: 100%;
+    }
+
+    .restaurant-footer {
+        padding: 50px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-box:not(:last-child) {
+        border-right: none;
+        border-bottom: 1px solid #536663;
+    }
+
+    .back-to-top {
+        right: 20px;
+        bottom: 15px;
+    }
+}
+
